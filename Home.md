@@ -19,7 +19,7 @@ where $\omega$ does not depend on time but contributing to the correlation among
 
 ### Modeling relative gene abundance with scRNA-seq data
 
-The observed gene abundance consists of the true gene expression vector $x_k^{(ss)}$ and known confounders (e.g from PCA).  
+The relative gene abundance ($p_{ki}$) consists of the true gene expression vector $x_k^{(ss)}$ and known confounders (e.g from PCA). With that, we can model the final UMI read count for each gene i as $y_{ki} \sim \text{Binom}\(n_k, p_{ki}\)$.
  
 
 
